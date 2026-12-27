@@ -115,8 +115,11 @@ The Excel dashboard presents the main findings through charts and visual summari
 
 Dashboard screenshot:
 ![Cafe Sales Dashboard](Screenshots/Dashboard.png)
+
 Analysis screenshot:
+
 ![Sales Analysis](Screenshots/Analysis.png)
+
 ## Business Recommendations
 Based on the observed patterns:
 - Review the performance of less frequently recorded products before planning promotions.
